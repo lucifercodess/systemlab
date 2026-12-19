@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Studio</title>
+  </head>
+  <body>
+    <header>
+      <strong></strong
+      ><select id="projects" aria-label="Open project"></select
+      ><button id="new">New</button><button id="copy">Fork</button
+      ><button id="remove">Delete</button><span class="fill"></span
+      ><small id="save"></small><button id="import">Import</button
+      ><input hidden type="file" accept=".json" id="file" /><button id="export">
+        Export JSON</button
+      ><button id="image">SVG</button>
+    </header>
+    <main>
+      <aside>
+        <div id="intro"></div>
+        <input
+          id="search"
+          placeholder="Search library"
+          aria-label="Search library"
+        />
+        <div id="library"></div>
+      </aside>
+      <section>
+        <nav>
+          <button id="undo">↶ Undo</button><button id="redo">↷ Redo</button
+          ><button id="grid">Snap</button><button id="mode"></button
+          ><span class="fill"></span><button id="minus">−</button
+          ><button id="fit">Fit</button><button id="plus">+</button>
+        </nav>
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          id="stage"
+          tabindex="0"
+          aria-label="Design canvas"
+        ></svg>
+        <footer>
+          <span id="count"></span><span class="fill"></span><span id="zoom"></span
+          ><button id="help">Shortcuts</button>
+        </footer>
+      </section>
+      <aside id="right">
+        <div id="details"></div>
+        <div id="outline"></div>
+      </aside>
+    </main>
+    <dialog>
+      <form method="dialog">
+        <h2></h2>
+        <p></p>
+        <input required maxlength="70" />
+        <div class="actions">
+          <button value="cancel" formnovalidate>Cancel</button
+          ><button class="primary" value="ok">OK</button>
+        </div>
+      </form>
+    </dialog>
+    <output hidden></output>
+    <script type="module" src="studio.js"></script>
+  </body>
+</html>
